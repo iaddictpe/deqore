@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEQORE La Inmobiliaria · Departamentos en Miraflores y Surco</title>
+<meta name="description" content="DEQORE La Inmobiliaria: departamentos en Miraflores (Av. del Ejército 243, a 250 m del malecón) y próximamente en Surco.">
+<meta property="og:title" content="DEQORE La Inmobiliaria">
+<meta property="og:description" content="Departamentos en Miraflores y Surco.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#002D65">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23002D65'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='30' text-anchor='middle' fill='%23B4FFB9'%3Edq%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#002D65;--navy2:#001F47;--menta:#B4FFB9;--teal:#008A68;--hueso:#F4F5F2;--tinta:#16202E;--gris:#5A6472;--linea:#D9DDD8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Montserrat,system-ui,sans-serif;color:var(--tinta);background:#fff;line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.w{width:min(1160px,calc(100% - 48px));margin:0 auto}
+h1,h2,h3{font-weight:600;letter-spacing:-.015em;line-height:1.15;color:var(--navy)}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:19px}
+p{color:var(--gris)}
+.lead{max-width:560px;margin-top:16px}
+section{padding:clamp(64px,8vw,104px) 0}
+.sub{font-size:13px;font-weight:600;color:var(--teal);margin-bottom:10px}
+.btn{display:inline-block;padding:14px 26px;font-weight:600;font-size:14.5px;border:1.5px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer;font-family:inherit;transition:background .2s,color .2s}
+.btn:hover{background:#fff;color:var(--navy)}
+.btn.o{background:transparent;color:var(--navy)}
+.btn.o:hover{background:var(--navy);color:#fff}
+.btn.w2{border-color:#fff;background:#fff;color:var(--navy)}
+.btn.w2:hover{background:transparent;color:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.nota{font-size:11.5px;color:var(--gris);margin-top:10px}
+figure{position:relative}
+figure small{position:absolute;right:10px;bottom:8px;font-size:10.5px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:#fff;border-bottom:1px solid var(--linea)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:72px}
+header img{height:48px;width:auto}
+nav{display:flex;align-items:center;gap:30px}
+nav a{font-size:14px;font-weight:500;color:var(--tinta)}
+nav a:hover{color:var(--teal)}
+nav .btn{padding:10px 20px;color:#fff}
+nav .btn:hover{color:var(--navy)}
+.ham{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.ham i{display:block;width:22px;height:2px;background:var(--navy);margin:5px auto}
+
+.hero{padding:72px 0 0;background:var(--hueso)}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center;min-height:min(calc(100svh - 72px),720px)}
+.hero h1{font-size:clamp(36px,4.8vw,60px)}
+.hero p{font-size:18px;max-width:440px;margin-top:20px}
+.hero figure{align-self:stretch;min-height:420px}
+.hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 72%}
+
+.marca .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,7vw,100px)}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:36px}
+.tres div{border-top:2px solid var(--navy);padding-top:14px}
+.tres p{font-size:14.5px;margin-top:6px}
+
+.proy{background:var(--hueso)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px}
+.card{background:#fff;border:1px solid var(--linea);display:flex;flex-direction:column}
+.card figure{aspect-ratio:16/10;overflow:hidden;background:var(--navy)}
+.card figure img{width:100%;height:100%;object-fit:cover;object-position:center 68%}
+.card .ph{display:flex;align-items:center;justify-content:center;height:100%;color:var(--menta);font-size:15px;font-weight:500;letter-spacing:.04em}
+.card .in{padding:26px 28px 30px;display:flex;flex-direction:column;flex:1}
+.est{font-size:12.5px;font-weight:600;color:var(--teal)}
+.card h3{font-size:28px;margin-top:4px}
+.card .dir{font-size:14.5px;margin-top:4px}
+.card ul{list-style:none;margin:18px 0 24px;font-size:14.5px;color:var(--tinta)}
+.card li{padding:9px 0;border-top:1px solid var(--linea)}
+.card li:last-child{border-bottom:1px solid var(--linea)}
+.card .btn{align-self:flex-start;margin-top:auto}
+
+.mf-top{display:grid;grid-template-columns:1fr .8fr;gap:clamp(32px,6vw,80px);align-items:center}
+.mf-top figure{aspect-ratio:3/4;overflow:hidden}
+.mf-top img{width:100%;height:100%;object-fit:cover;object-position:center 70%}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:34px;border-top:1px solid var(--linea)}
+.stats div{padding:18px 12px 0 0}
+.stats b{display:block;font-size:clamp(26px,3vw,36px);font-weight:600;color:var(--navy);line-height:1.1}
+.stats span{font-size:12.5px;color:var(--gris)}
+.fotos{display:grid;grid-template-columns:1.6fr 1fr;gap:14px;padding:0}
+.fotos figure{height:clamp(260px,38vw,460px);overflow:hidden}
+.fotos img{width:100%;height:100%;object-fit:cover}
+.fotos figcaption{position:absolute;left:14px;bottom:10px;font-size:12px;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.7)}
+
+.ubi .w{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,6vw,72px);align-items:start}
+.ubi figure{border:1px solid var(--linea)}
+.dist{display:flex;gap:32px;margin:26px 0 8px}
+.dist b{display:block;font-size:30px;font-weight:600;color:var(--navy);line-height:1.1}
+.dist span{font-size:13px;color:var(--gris)}
+.poi h4{font-size:13px;font-weight:600;color:var(--navy);margin:20px 0 4px}
+.poi p{font-size:14.5px}
+
+.areas{background:var(--hueso)}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px}
+.gal figure{aspect-ratio:4/3;overflow:hidden;background:#ddd}
+.gal figure.a{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figure.a img{position:absolute;inset:0}
+.gal figcaption{position:absolute;left:0;bottom:0;background:#fff;color:var(--navy);font-size:13px;font-weight:500;padding:7px 14px}
+
+.int .w{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,6vw,72px);align-items:center}
+.int figure{aspect-ratio:16/10;overflow:hidden}
+.int img{width:100%;height:100%;object-fit:cover}
+.tabs{display:flex;flex-wrap:wrap;gap:0;margin-top:30px;border-bottom:1px solid var(--linea)}
+.tabs button{font-family:inherit;font-weight:500;font-size:14.5px;padding:12px 20px;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;background:none;color:var(--gris);cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--navy);border-color:var(--navy);font-weight:600}
+.tipo{display:none;grid-template-columns:.9fr 1fr;gap:clamp(28px,5vw,70px);align-items:center;margin-top:30px}
+.tipo.on{display:grid}
+.tipo figure{background:var(--hueso);padding:22px;display:flex;justify-content:center}
+.tipo img{max-height:500px;width:auto}
+.tipo .m2{font-size:clamp(38px,5vw,56px);font-weight:600;color:var(--navy);line-height:1.1}
+.tipo .m2 small{font-size:.45em;font-weight:500}
+.tabla{margin-top:18px}
+.tabla div{display:flex;gap:18px;padding:12px 0;border-top:1px solid var(--linea);font-size:15px}
+.tabla div:last-child{border-bottom:1px solid var(--linea)}
+.tabla b{flex:none;width:150px;font-weight:600;color:var(--navy)}
+.tabla span{color:var(--tinta)}
+.ficha{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin-top:26px}
+
+.surco{background:var(--navy)}
+.surco h2,.surco .tabla b{color:#fff}
+.surco p,.surco .tabla span{color:rgba(255,255,255,.82)}
+.surco .sub{color:var(--menta)}
+.surco .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center}
+.surco .tabla div{border-color:rgba(255,255,255,.2)}
+
+.resp .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:start}
+.obras{display:grid;grid-template-columns:1.25fr 1fr;gap:14px}
+.obras figure{height:380px;overflow:hidden}
+.obras img{width:100%;height:100%;object-fit:cover}
+.obras p{font-size:13.5px;margin-top:8px;line-height:1.45}
+.obras b{display:block;color:var(--navy);font-weight:600;font-size:15px}
+
+.cont{background:var(--hueso)}
+.cont .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:start}
+form{background:#fff;padding:clamp(22px,3.5vw,36px);border:1px solid var(--linea);display:grid;gap:14px}
+label{font-size:13px;font-weight:600;color:var(--navy);display:grid;gap:6px}
+input,select,textarea{font-family:inherit;font-size:15.5px;padding:12px 14px;border:1px solid #BFC6C2;border-radius:0;background:#fff;color:var(--tinta);width:100%;font-weight:400}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--navy);outline-offset:-1px}
+form .btn{margin-top:4px;text-align:center}
+.datos{margin-top:28px;font-size:15.5px}
+.datos div{padding:14px 0;border-top:1px solid var(--linea)}
+.datos div:last-child{border-bottom:1px solid var(--linea)}
+.datos span{display:block;font-size:12.5px;color:var(--gris)}
+.datos a,.datos b{font-weight:600;color:var(--navy)}
+
+footer{background:var(--navy2);color:rgba(255,255,255,.7);padding:44px 0 30px;font-size:12.5px}
+footer .top{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.15)}
+footer .l{font-weight:700;font-size:26px;letter-spacing:-.02em;color:#fff}
+footer .l span{color:var(--menta)}
+footer .ln a{color:#fff;font-size:13.5px;margin-left:22px}
+footer p{color:rgba(255,255,255,.65);margin-top:16px;max-width:860px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:40;width:54px;height:54px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.22)}
+.wa svg{width:28px;height:28px;fill:#fff}
+
+@media (max-width:900px){
+  .hero .w,.marca .w,.cards,.mf-top,.ubi .w,.int .w,.tipo.on,.surco .w,.resp .w,.cont .w,.ficha{grid-template-columns:1fr}
+  .ham{display:block}
+  nav{position:fixed;inset:72px 0 auto 0;background:#fff;flex-direction:column;align-items:flex-start;gap:0;padding:4px 24px 24px;border-bottom:1px solid var(--linea);display:none}
+  nav.open{display:flex}
+  nav a{padding:14px 0;width:100%;border-bottom:1px solid var(--linea);font-size:16px}
+  nav .btn{margin-top:16px;width:auto;padding:12px 22px}
+  .hero .w{min-height:0;padding-top:44px;gap:36px}
+  .hero figure{min-height:0;aspect-ratio:4/5;margin:0 -24px}
+  .tres{grid-template-columns:1fr;gap:18px}
+  .mf-top figure{order:-1;aspect-ratio:4/5}
+  .stats{grid-template-columns:1fr 1fr}
+  .fotos{grid-template-columns:1fr}
+  .gal{grid-template-columns:1fr 1fr}
+  .gal figure.a{grid-row:auto;aspect-ratio:4/3}
+  .tabs button{padding:10px 12px;font-size:13.5px}
+  .tabla b{width:140px}
+  .obras figure{height:260px}
+  .tipo img{max-height:380px}
+  footer .ln a{margin:0 18px 0 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="w">
+    <a href="#inicio"><img src="img/logo.png" alt="DEQORE La Inmobiliaria"></a>
+    <button class="ham" id="ham" aria-label="Abrir menú"><i></i><i></i><i></i></button>
+    <nav id="nav">
+      <a href="#miraflores">Miraflores</a>
+      <a href="#surco">Surco</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto" class="btn">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="w">
+    <div>
+      <h1>Diseñamos espacios para vivir mejor.</h1>
+      <p>Somos una inmobiliaria con dos proyectos en Lima: Miraflores, en lanzamiento, y Surco, que sale pronto.</p>
+      <div class="cta">
+        <a href="#miraflores" class="btn">Ver Miraflores</a>
+        <a href="#surco" class="btn o">Ver Surco</a>
+      </div>
+    </div>
+    <figure><img src="img/fachada.jpg" alt="Fachada del edificio en Av. del Ejército 243, Miraflores"><small>Imagen referencial</small></figure>
+  </div>
+</section>
+
+<section class="marca">
+  <div class="w">
+    <h2>Arquitectura que conecta diseño y bienestar</h2>
+    <div>
+      <p>El nombre DEQORE viene de dos palabras: la D de diseño y QORE, de core, el centro. Hacemos edificios de pocos departamentos, con buena luz, materiales naturales y áreas comunes que sí se usan.</p>
+      <div class="tres">
+        <div><h3>Diseño</h3><p>Arquitectura contemporánea y plantas funcionales.</p></div>
+        <div><h3>Bienestar</h3><p>Luz natural, ventilación y contacto con el verde.</p></div>
+        <div><h3>Armonía</h3><p>Materiales naturales y texturas cálidas.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="proy" id="proyectos">
+  <div class="w">
+    <h2>Proyectos</h2>
+    <div class="cards">
+      <article class="card">
+        <figure><img src="img/lobby.jpg" alt="Lobby del proyecto Miraflores" loading="lazy" style="object-position:center"><small>Imagen referencial</small></figure>
+        <div class="in">
+          <div class="est">En lanzamiento</div>
+          <h3>Miraflores</h3>
+          <p class="dir">Av. del Ejército 243</p>
+          <ul><li>30 departamentos en 11 pisos</li><li>73 y 95 m², de 2 y 3 dormitorios</li><li>3 dúplex con azotea privada</li><li>A 250 m del malecón</li></ul>
+          <a href="#miraflores" class="btn">Ver proyecto</a>
+        </div>
+      </article>
+      <article class="card">
+        <figure><div class="ph">Imágenes muy pronto</div></figure>
+        <div class="in">
+          <div class="est">Próximamente</div>
+          <h3>Surco</h3>
+          <p class="dir">Calle Narciso Rodrigo</p>
+          <ul><li>15 departamentos</li><li>83 y 108 m²</li><li>Cerca de la Universidad ESAN</li></ul>
+          <a href="#surco" class="btn o">Más información</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="miraflores">
+  <div class="w mf-top">
+    <div>
+      <div class="sub">Miraflores · Av. del Ejército 243</div>
+      <h2>Vive el malecón todos los días</h2>
+      <p class="lead">Un edificio de 11 pisos con solo 30 departamentos, a una cuadra del Parque Miguel Grau y a 250 m del malecón.</p>
+      <p class="lead">Toda la experiencia del malecón, sin pagar el precio de la primera línea.</p>
+      <div class="stats">
+        <div><b>11</b><span>pisos + azotea</span></div>
+        <div><b>30</b><span>departamentos</span></div>
+        <div><b>3</b><span>por piso</span></div>
+        <div><b>40</b><span>estacionamientos</span></div>
+      </div>
+      <div class="cta"><a href="#contacto" class="btn">Pedir precios y planos</a></div>
+    </div>
+    <figure><img src="img/fachada.jpg" alt="Fachada del edificio, Miraflores" loading="lazy"><small>Imagen referencial</small></figure>
+  </div>
+</section>
+
+<div class="fotos">
+  <figure><img src="img/malecon.jpg" alt="Malecón de Miraflores y Costa Verde" loading="lazy"><figcaption>Malecón de Miraflores</figcaption></figure>
+  <figure><img src="img/playa.jpg" alt="Playa de la Costa Verde con tablistas" loading="lazy"><figcaption>Costa Verde</figcaption></figure>
+</div>
+
+<section class="ubi" id="ubicacion">
+  <div class="w">
+    <div>
+      <h2>Ubicación</h2>
+      <p class="lead">Av. del Ejército 243, Miraflores.</p>
+      <div class="dist">
+        <div><b>130 m</b><span>al Parque Miguel Grau</span></div>
+        <div><b>250 m</b><span>al malecón</span></div>
+      </div>
+      <div class="poi">
+        <h4>Parques</h4>
+        <p>Miguel Grau, El Libro (malecón), Isaac Rabin, Tres Picos, Chino y María Reiche.</p>
+        <h4>Colegios</h4>
+        <p>Medalla de María, Scipión E. Llona, San Silvestre y Mater Purissima.</p>
+        <h4>Supermercados</h4>
+        <p>Tottus Comandante Espinar y Wong Óvalo Gutiérrez.</p>
+      </div>
+      <div class="cta"><a class="btn o" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=-12.1180028,-77.0440098">Ver en Google Maps</a></div>
+    </div>
+    <figure><img src="img/mapa.jpg" alt="Mapa de ubicación: Av. del Ejército 243, Miraflores" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="w">
+    <h2>Áreas comunes</h2>
+    <p class="lead">Pensadas para quienes corren, pedalean o surfean en el malecón, y para quedarse en casa el fin de semana.</p>
+    <div class="gal">
+      <figure class="a"><img src="img/lobby.jpg" alt="Lobby" loading="lazy"><figcaption>Lobby</figcaption></figure>
+      <figure><img src="img/sum.jpg" alt="SUM con coworking y lounge" loading="lazy"><figcaption>SUM con coworking</figcaption></figure>
+      <figure><img src="img/terraza.jpg" alt="Terraza jardín con juegos" loading="lazy"><figcaption>Terraza jardín con juegos</figcaption></figure>
+      <figure><img src="img/parrilla.jpg" alt="Parrillas en la azotea" loading="lazy"><figcaption>Parrillas en la azotea</figcaption></figure>
+      <figure><img src="img/bicis.jpg" alt="Estacionamiento de bicis y tablas" loading="lazy"><figcaption>Bicis y tablas</figcaption></figure>
+      <figure><img src="img/carwash.jpg" alt="Carwash y lavado de tablas" loading="lazy"><figcaption>Carwash y lavado de tablas</figcaption></figure>
+    </div>
+    <p class="nota">Imágenes referenciales. También hay una zona de yoga en la azotea.</p>
+  </div>
+</section>
+
+<section class="int">
+  <div class="w">
+    <figure><img src="img/interior.jpg" alt="Interior de un departamento" loading="lazy"><small>Imagen referencial</small></figure>
+    <div>
+      <h2>Departamentos de 73 y 95 m²</h2>
+      <p class="lead">De 2 y 3 dormitorios. El de 73 m² tiene un estudio que puede convertirse en tercer dormitorio, cuarto de los chicos u oficina.</p>
+      <p class="lead">La cocina viene con grifería Ramón Soler con agua filtrada.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tipologias" style="padding-top:0">
+  <div class="w">
+    <h2>Tipologías</h2>
+    <p class="lead">Tres departamentos por piso, todos con ventilación e iluminación natural.</p>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-t="t1">73 m²</button>
+      <button role="tab" aria-selected="false" data-t="t2">95 m² con terraza</button>
+      <button role="tab" aria-selected="false" data-t="t3">95 m²</button>
+      <button role="tab" aria-selected="false" data-t="t4">Dúplex</button>
+    </div>
+    <div class="tipo on" id="t1">
+      <figure><img src="img/plano_t1.jpg" alt="Plano tipo 1, 73.01 m²" loading="lazy"></figure>
+      <div><div class="sub">Tipo 1</div><div class="m2">73.01 <small>m²</small></div>
+        <div class="tabla"><div><b>Dormitorios</b><span>2 + estudio convertible a 3er dormitorio</span></div><div><b>Baños</b><span>2</span></div><div><b>Ambientes</b><span>Sala-comedor, kitchenette, lavandería</span></div></div>
+        <div class="cta"><a href="#contacto" class="btn" data-msg="el departamento de 73 m²">Cotizar</a></div></div>
+    </div>
+    <div class="tipo" id="t2">
+      <figure><img src="img/plano_t2.jpg" alt="Plano tipo 2, 95.04 m²" loading="lazy"></figure>
+      <div><div class="sub">Tipo 2</div><div class="m2">95.04 <small>m²</small></div>
+        <div class="tabla"><div><b>Dormitorios</b><span>3</span></div><div><b>Baños</b><span>3 (principal con baño propio)</span></div><div><b>Ambientes</b><span>Sala-comedor, kitchenette, lavandería</span></div><div><b>Terraza</b><span>Sí</span></div></div>
+        <div class="cta"><a href="#contacto" class="btn" data-msg="el departamento de 95 m² con terraza">Cotizar</a></div></div>
+    </div>
+    <div class="tipo" id="t3">
+      <figure><img src="img/plano_t3.jpg" alt="Plano tipo 3, 95.41 m²" loading="lazy"></figure>
+      <div><div class="sub">Tipo 3</div><div class="m2">95.41 <small>m²</small></div>
+        <div class="tabla"><div><b>Dormitorios</b><span>3</span></div><div><b>Baños</b><span>3 (principal con baño propio)</span></div><div><b>Ambientes</b><span>Sala-comedor, kitchenette, lavandería</span></div></div>
+        <div class="cta"><a href="#contacto" class="btn" data-msg="el departamento de 95 m²">Cotizar</a></div></div>
+    </div>
+    <div class="tipo" id="t4" style="grid-template-columns:1fr;max-width:620px">
+      <div><div class="sub">Piso 11 y azotea</div><div class="m2">3 <small>dúplex</small></div>
+        <div class="tabla"><div><b>Distribución</b><span>Dormitorios abajo, zona social arriba</span></div><div><b>Azotea privada</b><span>De 42 a 48 m²</span></div></div>
+        <div class="cta"><a href="#contacto" class="btn" data-msg="un dúplex con azotea">Consultar</a></div></div>
+    </div>
+    <p class="nota">Planos referenciales, sujetos a cambios. Mobiliario no incluido.</p>
+
+    <h2 style="margin-top:80px">Ficha técnica</h2>
+    <div class="ficha">
+      <div class="tabla">
+        <div><b>Ubicación</b><span>Av. del Ejército 243, Miraflores</span></div>
+        <div><b>Edificio</b><span>11 pisos + azotea, 4 sótanos</span></div>
+        <div><b>Departamentos</b><span>30 en total, 3 por piso</span></div>
+        <div><b>Tipologías</b><span>73 m² (2 dorm + estudio) y 95 m² (3 dorm)</span></div>
+        <div><b>Dúplex</b><span>3 en el piso 11, con azotea privada</span></div>
+      </div>
+      <div class="tabla">
+        <div><b>Estacionamientos</b><span>40 en sótanos</span></div>
+        <div><b>Ascensores</b><span>2</span></div>
+        <div><b>Áreas comunes</b><span>Lobby, SUM, terraza jardín, 2 parrillas, yoga, bicis y tablas, carwash</span></div>
+        <div><b>Grifería</b><span>Ramón Soler con agua filtrada</span></div>
+        <div><b>Primer piso</b><span>Lobby, SUM, jardín y local comercial</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="surco" id="surco">
+  <div class="w">
+    <div>
+      <div class="sub">Surco · Próximamente</div>
+      <h2>15 departamentos cerca de ESAN</h2>
+      <p class="lead">Nuestro segundo proyecto está en la Calle Narciso Rodrigo, una zona residencial de Surco. Todavía estamos cerrando los detalles.</p>
+      <p class="lead">Si te interesa, déjanos tus datos y te escribimos cuando salga a la venta.</p>
+      <div class="cta"><a href="#contacto" class="btn w2" data-proy="Surco">Quiero que me avisen</a></div>
+    </div>
+    <div class="tabla">
+      <div><b>Ubicación</b><span>Calle Narciso Rodrigo, Surco</span></div>
+      <div><b>Cerca de</b><span>Universidad ESAN</span></div>
+      <div><b>Departamentos</b><span>15</span></div>
+      <div><b>Tipologías</b><span>83 m² y 108 m²</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="resp" id="nosotros">
+  <div class="w">
+    <div>
+      <div class="sub">Nosotros</div>
+      <h2>30 años construyendo en Lima</h2>
+      <p class="lead">DEQORE es la inmobiliaria de Constructora e Inmobiliaria RAV, que dirige el Ing. Luis Zapata López, ingeniero civil de la PUCP con máster en Dirección Inmobiliaria por la Politécnica de Madrid.</p>
+      <p class="lead">En 30 años ha dirigido la construcción de más de 1,000 viviendas, incluidos edificios de hasta 31 pisos. Desde 2018 desarrolla proyectos propios.</p>
+    </div>
+    <div>
+      <div class="obras">
+        <div><figure><img src="img/litoral900.jpg" alt="Litoral 900, Miraflores" loading="lazy"></figure><p><b>Litoral 900</b>Av. del Ejército 900, Miraflores. 125 departamentos.</p></div>
+        <div><figure><img src="img/helio2.jpg" alt="Helio 2, Santa Beatriz" loading="lazy"></figure><p><b>Helio 2</b>Santa Beatriz. 31 pisos, 363 departamentos.</p></div>
+      </div>
+      <p class="nota">Proyectos construidos bajo la dirección del Ing. Luis Zapata López.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cont" id="contacto">
+  <div class="w">
+    <div>
+      <h2>Contacto</h2>
+      <p class="lead">Déjanos tus datos y un asesor te escribe con precios, planos y disponibilidad.</p>
+      <div class="datos">
+        <div><span>WhatsApp y llamadas</span><a href="https://wa.me/51941662781" target="_blank" rel="noopener">941 662 781</a></div>
+        <div><span>Sala de ventas</span><b>Av. del Ejército 243, Miraflores</b></div>
+      </div>
+    </div>
+    <form id="f" novalidate>
+      <label>Nombre y apellido<input name="n" required autocomplete="name"></label>
+      <label>Celular<input name="t" required type="tel" inputmode="tel" autocomplete="tel"></label>
+      <label>Proyecto
+        <select name="p" id="selp"><option>Miraflores</option><option>Surco</option><option>Ambos</option></select>
+      </label>
+      <label>Mensaje (opcional)<textarea name="m" id="msg" rows="3"></textarea></label>
+      <button class="btn" type="submit">Enviar por WhatsApp</button>
+      <p class="nota" style="margin:0;text-align:center">Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="w">
+    <div class="top">
+      <a href="#inicio" class="l">de<span>q</span>ore</a>
+      <div class="ln"><a href="#miraflores">Miraflores</a><a href="#surco">Surco</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></div>
+    </div>
+    <p>Información referencial, sujeta a cambios según el proyecto definitivo y las licencias correspondientes. Las imágenes, planos y áreas son referenciales. Un proyecto de Constructora e Inmobiliaria RAV.</p>
+    <p>© 2026 DEQORE La Inmobiliaria</p>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/51941662781?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20los%20proyectos%20DEQORE" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.800 3 3 8.800 3 16c0 2.300.6 4.500 1.700 6.400L3 29l6.800-1.700c1.900 1 4 1.600 6.200 1.600 7.200 0 13-5.800 13-13S23.200 3 16 3zm0 23.600c-2 0-3.900-.5-5.600-1.500l-.4-.2-4 1 1.100-3.900-.3-.4A10.500 10.500 0 0 1 5.400 16C5.400 10.100 10.100 5.400 16 5.400S26.600 10.100 26.600 16 21.900 26.600 16 26.600zm5.800-7.900c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.2-.2.300-.8 1-1 1.200-.2.2-.4.2-.7.100-.3-.2-1.300-.5-2.500-1.600-.9-.8-1.600-1.800-1.700-2.100-.2-.3 0-.5.100-.7l.5-.6c.2-.2.2-.3.3-.5.100-.2.100-.4 0-.6l-1-2.400c-.3-.6-.5-.5-.7-.6h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.100-1.200 2.800 0 1.600 1.200 3.200 1.400 3.400.2.2 2.300 3.600 5.700 5 .8.300 1.400.5 1.900.7.8.3 1.500.2 2.100.100.6-.1 1.900-.8 2.200-1.500.3-.8.3-1.400.2-1.500-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<script>
+const nav=document.getElementById('nav');
+document.getElementById('ham').onclick=()=>nav.classList.toggle('open');
+nav.querySelectorAll('a').forEach(a=>a.onclick=()=>nav.classList.remove('open'));
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
+  document.querySelectorAll('.tipo').forEach(t=>t.classList.toggle('on',t.id===b.dataset.t));
+});
+document.querySelectorAll('[data-msg]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('msg').value='Quiero cotizar '+a.dataset.msg+' en Miraflores.';document.getElementById('selp').value='Miraflores'}));
+document.querySelectorAll('[data-proy]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('selp').value=a.dataset.proy}));
+document.getElementById('f').onsubmit=e=>{
+  e.preventDefault();const f=e.target,n=f.n.value.trim(),t=f.t.value.trim();
+  if(!n){f.n.focus();return} if(t.replace(/\D/g,'').length<9){f.t.focus();return}
+  const proy=f.p.value==='Ambos'?'los proyectos de Miraflores y Surco':'el proyecto de '+f.p.value;
+  let txt='Hola, soy '+n+'. Me interesa '+proy+' de DEQORE.\nMi celular: '+t;
+  if(f.m.value.trim())txt+='\n'+f.m.value.trim();
+  window.open('https://wa.me/51941662781?text='+encodeURIComponent(txt),'_blank','noopener');
+};
+</script>
+</body>
+</html>
